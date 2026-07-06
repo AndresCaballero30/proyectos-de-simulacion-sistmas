@@ -1,0 +1,30 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+share/
+Include/
+*.pyc
+__pycache__/
+
+# Node / JS
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+
+# Sistema
+.DS_Store
+Thumbs.db
